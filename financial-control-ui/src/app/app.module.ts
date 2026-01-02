@@ -7,6 +7,13 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { LayoutModule } from './layout/layout.module';
 
+import { ServiceBase } from './core/ServiceBase';
+
+
+export function initializeApp(serviceBase: ServiceBase): () => Promise<void> {
+  return () => serviceBase.loadEnvironment();
+}
+
 @NgModule({
   declarations: [
     AppComponent
@@ -17,7 +24,9 @@ import { LayoutModule } from './layout/layout.module';
     AppRoutingModule,
     LayoutModule
   ],
-  providers: [],
+  providers: [
+     ServiceBase,
+  ],
   bootstrap: [AppComponent]
 })
 export class AppModule { }
