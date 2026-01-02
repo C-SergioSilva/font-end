@@ -1,0 +1,26 @@
+
+.navbar {
+    height: 64px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    // The positioning is now handled by the main layout component.
+    // This component is just a block now.
+    background-color: #f8f9fa; // bg-light
+    box-shadow: 0 .125rem .25rem rgba(0,0,0,.075)!important;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.feather-user {
+    color: #6c757d; // secondary color
+}
+
+.btn-outline-danger {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+

@@ -1,0 +1,11 @@
+
+<app-sidebar (isCollapsedChange)="isSidebarCollapsed = $event"></app-sidebar>
+
+<div class="page-container">
+  <app-header></app-header>
+  <div class="content-wrapper">
+    <main class="main-content">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>

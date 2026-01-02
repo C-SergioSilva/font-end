@@ -1,0 +1,25 @@
+
+$sidebar-width: 250px;
+$sidebar-collapsed-width: 80px;
+
+:host {
+    display: flex;
+
+    .page-container {
+        flex-grow: 1;
+        margin-left: $sidebar-width;
+        transition: margin-left 0.3s ease;
+        // The header is now inside this container and will move with it.
+    }
+
+    .main-content {
+        padding: 2rem;
+    }
+
+    &.sidebar-collapsed {
+        .page-container {
+            margin-left: $sidebar-collapsed-width;
+        }
+    }
+}
+
