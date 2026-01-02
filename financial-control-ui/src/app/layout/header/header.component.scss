@@ -24,3 +24,18 @@
     gap: 0.5rem;
 }
 
+// Styles for the SVG Logo
+.logo-svg {
+  .logo-gradient-start {
+    stop-color: #0d6efd;
+  }
+  .logo-gradient-end {
+    stop-color: #1e293b;
+  }
+  .logo-text {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    fill: #1e293b;
+  }
+}
